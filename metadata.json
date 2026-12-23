@@ -1,0 +1,6 @@
+{
+  "name": "Rhythm",
+  "description": "Listen to free full-length songs in every language, 60s and 90s classics, singer playlists, and YouTube hits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
